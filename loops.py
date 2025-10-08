@@ -14,13 +14,28 @@
 # 7 x 9 = 63
 # 7 x 10 = 70
 
-
 # Probeer het eerst zonder loop,
 
+getal = int(input('voer een getal in: ' ))
+
+print (getal,'x 1 =', getal *1)
+print (getal,'x 2 =', getal *2)
+print (getal,'x 3 =', getal *3)
+print (getal,'x 4 =', getal *4)
+print (getal,'x 5 =', getal *5)
+print (getal,'x 6 =', getal *6)
+print (getal,'x 7 =', getal *7)
+print (getal,'x 8 =', getal *8)
+print (getal,'x 9 =', getal *9)
+print (getal,'x 10 =', getal *10)
 
 # Probeer het nu met een loop.
 
+for a in range(1,11):
+    print (getal, 'x', a, '=', getal * a)
 
+for a in range(1,11):
+    print (f'{getal} x {a} = {getal*a}')
 # --------------------------------------------------------------------------------------------
 
 # Optellen
@@ -28,7 +43,12 @@
 
 # Bijvoorbeeld: de som van alle getallen tot 3 is 6 (1 + 2 + 3 = 6)
 
+limiet = int(input("Voer een limiet in: "))
+totaal = 0
 
+for a in range(1, limiet + 1):
+    totaal += a
+print("De som van alle getallen tot", limiet, "is:", totaal)
 
 # --------------------------------------------------------------------------------------------
 
@@ -38,12 +58,20 @@
 # Schrijf een programma dat de getallen van 1 tot 100 afdrukt.
 # Maar voor veelvouden van drie, druk "Fizz" af in plaats van het getal.
 # En voor veelvouden van vijf, druk "Buzz" af.
-# Voor veelvouden van zowel drie als vijf, druk "FizzBuzz" af.
+# Voor veelvouden van zowel drie als vijf, druk "FizzBuzz" a
 
+for i in range (1,101):
 
+    if i % 3 == 0 and i % 5 == 0:
+        print ('FizzBuzz')
+    elif i % 3 == 0:
+        print ('Fizz')
+    elif i % 5 == 0:
+        print ('Buzz')
+    else:
+        print (i)
 
 # --------------------------------------------------------------------------------------------
-
 
 # Fibonacci-reeks
 
@@ -67,6 +95,11 @@ a = 0
 b = 1
 
 # Eerst drukken we de eerste twee getallen af
-
-
+print (a)
+print (b)
 # Vervolgens berekenen we de volgende getallen en drukken ze af
+for _ in range(2, i):
+    c = a + b
+    print(c)
+    a = b
+    b = c
